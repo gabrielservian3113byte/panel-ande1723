@@ -110,7 +110,7 @@
     <div class="topbar">
       <div class="titles"><h1 id="topTitle">Resumen general</h1></div>
       <div class="right">
-        <span class="badge-live ok" title="El Excel (circuitos, productividad, ritmo) viene de SharePoint y solo se actualiza una vez por día."><span class="dot"></span> Excel actualizado 04/12/2026 14:51 hs</span>
+        <span class="badge-live ok" title="El Excel (circuitos, productividad, ritmo) viene de SharePoint y solo se actualiza una vez por día."><span class="dot"></span> Excel actualizado 05/12/2026 14:52 hs</span>
         <span id="badgeLotesLive" class="badge-live mute"><span class="dot"></span> Sheets: cargando…</span>
         <button class="btn-refresh" id="btnActualizar" onclick="actualizarEnVivo()">↻ Actualizar</button>
       </div>
@@ -125,7 +125,7 @@
           <div class="kpi c-blue"><div class="label">Total alimentadores</div><div class="value">734</div><div class="sub">6 regionales</div></div>
           <div class="kpi c-orange"><div class="label">En proceso</div><div class="value">18</div><div class="sub">circuitos activos hoy</div></div>
           <div class="kpi c-red"><div class="label">No iniciado</div><div class="value">703</div><div class="sub">circuitos sin arrancar</div></div>
-          <div class="kpi c-green"><div class="label">Finalizados</div><div class="value">13</div><div class="sub">actualizado 04/12/2026 14:51 hs</div></div>
+          <div class="kpi c-green"><div class="label">Finalizados</div><div class="value">13</div><div class="sub">actualizado 05/12/2026 14:52 hs</div></div>
         </div>
         <div class="grid cols-2" style="margin-top:16px;">
           <div class="panel-box">
@@ -219,8 +219,8 @@
         <div class="page-sub">Google Sheets publicado &middot; datos actualizados una vez por día por el pipeline</div>
         <div class="grid cols-4">
           <div class="kpi c-blue"><div class="label">Total lotes</div><div class="value" id="idLotesTotal">250</div><div class="sub">Items cargados en la hoja</div></div>
-          <div class="kpi c-green"><div class="label">En trámite</div><div class="value" id="idLotesTramite">80</div><div class="sub">Columna Z distinto de "Sin iniciar"</div></div>
-          <div class="kpi c-orange"><div class="label">En cola</div><div class="value" id="idLotesCola">170</div><div class="sub">Columna Z = Sin iniciar / vacío</div></div>
+          <div class="kpi c-green"><div class="label">En trámite</div><div class="value" id="idLotesTramite">79</div><div class="sub">Columna Z distinto de "Sin iniciar"</div></div>
+          <div class="kpi c-orange"><div class="label">En cola</div><div class="value" id="idLotesCola">171</div><div class="sub">Columna Z = Sin iniciar / vacío</div></div>
           <div class="kpi c-purple"><div class="label">Postes 8A</div><div class="value" id="idLotesPostes">4.562.187</div><div class="sub">Suma sobre lotes con conteo</div></div>
         </div>
 
@@ -257,12 +257,12 @@
           <div class="panel-box"><h3>Por regional (lotes en trámite)</h3><div id="idLotesBarsRegional">
 <div class="bar-row"><div class="lbl">ESTE</div><div class="bar-track"><div class="bar-fill" style="width:100%; background:#4d9fef"></div></div><div class="bar-val">34</div></div>
 <div class="bar-row"><div class="lbl">SUR</div><div class="bar-track"><div class="bar-fill" style="width:88%; background:#4d9fef"></div></div><div class="bar-val">30</div></div>
-<div class="bar-row"><div class="lbl">METRO Y CENTRAL</div><div class="bar-track"><div class="bar-fill" style="width:47%; background:#4d9fef"></div></div><div class="bar-val">16</div></div>
+<div class="bar-row"><div class="lbl">METRO Y CENTRAL</div><div class="bar-track"><div class="bar-fill" style="width:44%; background:#4d9fef"></div></div><div class="bar-val">15</div></div>
           </div></div>
           <div class="panel-box"><h3>Estado del lote (columna Z)</h3><div id="idLotesBarsEstado">
-<div class="bar-row"><div class="lbl">Sin iniciar</div><div class="bar-track"><div class="bar-fill" style="width:100%; background:#f0a94d"></div></div><div class="bar-val">170</div></div>
+<div class="bar-row"><div class="lbl">Sin iniciar</div><div class="bar-track"><div class="bar-fill" style="width:100%; background:#f0a94d"></div></div><div class="bar-val">171</div></div>
 <div class="bar-row"><div class="lbl">Aceptado</div><div class="bar-track"><div class="bar-fill" style="width:42%; background:#3ecf8e"></div></div><div class="bar-val">71</div></div>
-<div class="bar-row"><div class="lbl">Rechazado</div><div class="bar-track"><div class="bar-fill" style="width:5%; background:#f0645f"></div></div><div class="bar-val">8</div></div>
+<div class="bar-row"><div class="lbl">Rechazado</div><div class="bar-track"><div class="bar-fill" style="width:4%; background:#f0645f"></div></div><div class="bar-val">7</div></div>
 <div class="bar-row"><div class="lbl">En curso</div><div class="bar-track"><div class="bar-fill" style="width:1%; background:#f0a94d"></div></div><div class="bar-val">1</div></div>
           </div></div>
         </div>
@@ -342,25 +342,25 @@
         <div class="panel-box" style="margin-top:14px; border-color:#5a2e2c;">
           <h3 style="color:var(--red);">⚠ Próximas a vencer / vencidas <span style="color:var(--ink-mute); text-transform:none; font-weight:400;">(columna Fecha de vencimiento, ventana de 7 días)</span></h3>
           <div class="chips-wrap" id="idTareasProxVencer">
-<span class="chip atrasado">Hablar con Hugo Silvero para proyectos en BT. <small>(Gabriel Servian &middot; vencida hace 95 d.)</small></span>
-<span class="chip atrasado">Enviar correo a TA sobre realizar la comparativa de PD EO vs PD lev y detectar posibles postes que no se clasificaron transformadores. <small>(Gabriel Servian &middot; vencida hace 95 d.)</small></span>
-<span class="chip atrasado">Modificar documento esp requerimientosde Cymdist. <small>(Amado Arrieta &middot; vencida hace 92 d.)</small></span>
-<span class="chip atrasado">Borrar fotos no utlizadas en postgress <small>(Fernando Rodriguez &middot; vencida hace 92 d.)</small></span>
-<span class="chip atrasado">Desarrollo del flujo de trabajo para Levantamiento en el Chaco, se usara Atlas o Apsheet, ver metodologia de trabajo <small>(Fernando Rodriguez &middot; vencida hace 87 d.)</small></span>
-<span class="chip atrasado">Definir fecha de implementación de bonos por produccion <small>(Gabriel Servian &middot; vencida hace 87 d.)</small></span>
-<span class="chip atrasado">Revision de Flujo de Trabajo 8C, definicion de Jefe de Construccion de Circuitos <small>(Gabriel Servian &middot; vencida hace 86 d.)</small></span>
-<span class="chip atrasado">Reunion con TA sobre bonos por produccion (Analistas EO) <small>(Gabriel Servian &middot; vencida hace 86 d.)</small></span>
-<span class="chip atrasado">Ver que se necesita para levantar en el CHACO: tablets, camioneta, recursos, imagenes satelitales (Precio) <small>(Fernando Rodriguez &middot; vencida hace 85 d.)</small></span>
-<span class="chip atrasado">Dar seguimiento que vamos a hacer con la triple certificación 8A, ya no tenemos plazo <small>(Gabriel Servian &middot; vencida hace 85 d.)</small></span>
-<span class="chip atrasado">Hablar con ANDE sobre PLAN PILOTO <small>(Gabriel Servian &middot; vencida hace 74 d.)</small></span>
-<span class="chip atrasado">Insistir todos los dias a GV acerca del precio de las licencias lidar 360 MLS. <small>(Fernando Rodriguez &middot; vencida hace 74 d.)</small></span>
-<span class="chip atrasado">Enviar correo a TA para la triple certificacion a mediados de septiembre, conformar mas lotes <small>(Luis Alonso &middot; vencida hace 73 d.)</small></span>
-<span class="chip atrasado">Actualizar planilla de Proyección de Levantamiento y procesamiento de Datos <small>(Luis Alonso &middot; vencida hace 72 d.)</small></span>
-<span class="chip atrasado">Test de conocimientos para levantadores a pie. <small>(Luis Alonso &middot; vencida hace 56 d.)</small></span>
-<span class="chip atrasado">Enviar propuesta de Reunión para ver el documento de red nueva de terceros. <small>(Gabriel Servian &middot; vencida hace 49 d.)</small></span>
-<span class="chip atrasado">Aprobación ANDE de la guia de certificación 8A, fotos lidar <small>(Fernando Rodriguez &middot; vencida hace 43 d.)</small></span>
-<span class="chip atrasado">Mapa de Proyectos con Carlos para actualizar en EO, reglas de definicion de instalacion de postes, pd, a que metro esta del lindero, etc. <small>(Carlos Barreto &middot; vencida hace 21 d.)</small></span>
-<span class="chip atrasado">Reporte de Estructuras Desnormalizadas, como quedo esto? QUe falta para implementar? <small>(Luis Alonso &middot; vencida hace 21 d.)</small></span>
+<span class="chip atrasado">Hablar con Hugo Silvero para proyectos en BT. <small>(Gabriel Servian &middot; vencida hace 96 d.)</small></span>
+<span class="chip atrasado">Enviar correo a TA sobre realizar la comparativa de PD EO vs PD lev y detectar posibles postes que no se clasificaron transformadores. <small>(Gabriel Servian &middot; vencida hace 96 d.)</small></span>
+<span class="chip atrasado">Modificar documento esp requerimientosde Cymdist. <small>(Amado Arrieta &middot; vencida hace 93 d.)</small></span>
+<span class="chip atrasado">Borrar fotos no utlizadas en postgress <small>(Fernando Rodriguez &middot; vencida hace 93 d.)</small></span>
+<span class="chip atrasado">Desarrollo del flujo de trabajo para Levantamiento en el Chaco, se usara Atlas o Apsheet, ver metodologia de trabajo <small>(Fernando Rodriguez &middot; vencida hace 88 d.)</small></span>
+<span class="chip atrasado">Definir fecha de implementación de bonos por produccion <small>(Gabriel Servian &middot; vencida hace 88 d.)</small></span>
+<span class="chip atrasado">Revision de Flujo de Trabajo 8C, definicion de Jefe de Construccion de Circuitos <small>(Gabriel Servian &middot; vencida hace 87 d.)</small></span>
+<span class="chip atrasado">Reunion con TA sobre bonos por produccion (Analistas EO) <small>(Gabriel Servian &middot; vencida hace 87 d.)</small></span>
+<span class="chip atrasado">Ver que se necesita para levantar en el CHACO: tablets, camioneta, recursos, imagenes satelitales (Precio) <small>(Fernando Rodriguez &middot; vencida hace 86 d.)</small></span>
+<span class="chip atrasado">Dar seguimiento que vamos a hacer con la triple certificación 8A, ya no tenemos plazo <small>(Gabriel Servian &middot; vencida hace 86 d.)</small></span>
+<span class="chip atrasado">Hablar con ANDE sobre PLAN PILOTO <small>(Gabriel Servian &middot; vencida hace 75 d.)</small></span>
+<span class="chip atrasado">Insistir todos los dias a GV acerca del precio de las licencias lidar 360 MLS. <small>(Fernando Rodriguez &middot; vencida hace 75 d.)</small></span>
+<span class="chip atrasado">Enviar correo a TA para la triple certificacion a mediados de septiembre, conformar mas lotes <small>(Luis Alonso &middot; vencida hace 74 d.)</small></span>
+<span class="chip atrasado">Actualizar planilla de Proyección de Levantamiento y procesamiento de Datos <small>(Luis Alonso &middot; vencida hace 73 d.)</small></span>
+<span class="chip atrasado">Test de conocimientos para levantadores a pie. <small>(Luis Alonso &middot; vencida hace 57 d.)</small></span>
+<span class="chip atrasado">Enviar propuesta de Reunión para ver el documento de red nueva de terceros. <small>(Gabriel Servian &middot; vencida hace 50 d.)</small></span>
+<span class="chip atrasado">Aprobación ANDE de la guia de certificación 8A, fotos lidar <small>(Fernando Rodriguez &middot; vencida hace 44 d.)</small></span>
+<span class="chip atrasado">Mapa de Proyectos con Carlos para actualizar en EO, reglas de definicion de instalacion de postes, pd, a que metro esta del lindero, etc. <small>(Carlos Barreto &middot; vencida hace 22 d.)</small></span>
+<span class="chip atrasado">Reporte de Estructuras Desnormalizadas, como quedo esto? QUe falta para implementar? <small>(Luis Alonso &middot; vencida hace 22 d.)</small></span>
           </div>
         </div>
 
@@ -1334,7 +1334,7 @@ let LOTES_DATA = [
 {lote:68,regional:'METRO Y CENTRAL',estado_general:'Certificado',postes:99070,estado_lote:'Aceptado',muestra_ande:'Emitido',emitido_8a:'SI',hab8b:'',emitido_8b:''},
 {lote:69,regional:'METRO Y CENTRAL',estado_general:'Rechazado',postes:99720,estado_lote:'Rechazado',muestra_ande:'Emitido',emitido_8a:'NO',hab8b:'',emitido_8b:''},
 {lote:70,regional:'METRO Y CENTRAL',estado_general:'Rechazado',postes:99900,estado_lote:'Rechazado',muestra_ande:'Emitido',emitido_8a:'NO',hab8b:'',emitido_8b:''},
-{lote:71,regional:'METRO Y CENTRAL',estado_general:'Conformado',postes:null,estado_lote:'Rechazado',muestra_ande:'Emitido',emitido_8a:'NO',hab8b:'',emitido_8b:''},
+{lote:71,regional:'METRO Y CENTRAL',estado_general:'Conformado',postes:null,estado_lote:'Sin iniciar',muestra_ande:'Pendiente',emitido_8a:'NO',hab8b:'',emitido_8b:''},
 {lote:72,regional:'METRO Y CENTRAL',estado_general:'Rechazado',postes:null,estado_lote:'Rechazado',muestra_ande:'Emitido',emitido_8a:'NO',hab8b:'',emitido_8b:''},
 {lote:73,regional:'METRO Y CENTRAL',estado_general:'Conformado',postes:null,estado_lote:'Sin iniciar',muestra_ande:'Pendiente',emitido_8a:'NO',hab8b:'',emitido_8b:''},
 {lote:74,regional:'METRO Y CENTRAL',estado_general:'Conformado',postes:null,estado_lote:'Sin iniciar',muestra_ande:'Pendiente',emitido_8a:'NO',hab8b:'',emitido_8b:''},
